@@ -1,0 +1,36 @@
+{
+  "name": "@flynnteh/fakerkit",
+  "version": "1.0.0",
+  "description": "Generate fake data from Zod (and future) schemas with metadata support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest"
+  },
+  "keywords": [
+    "zod",
+    "faker",
+    "mock-data",
+    "schema",
+    "typescript"
+  ],
+  "author": "Flynn Teh",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "zod": "^4.0.14"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
